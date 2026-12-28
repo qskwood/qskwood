@@ -26,6 +26,7 @@ I'm no expert in most of these. I just like exploring, and some of it has turned
 ## Latest from the blog
 
 <!-- LATEST-POSTS:START (this section is regenerated automatically; edit outside the markers) -->
+- **Dec 28, 2026:** [How to reduce AWS public IP usage](https://qskwood.me/blog/2026/12/28/how-to-reduce-aws-public-ip-usage.html)
 - **Dec 14, 2026:** [How to age horses using their teeth](https://qskwood.me/blog/2026/12/14/how-to-age-horses-using-teeth.html)
 <!-- LATEST-POSTS:END -->
 
